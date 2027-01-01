@@ -2,9 +2,22 @@
 
 Мод для спидранов Granny 2 Reimagined на Windows. Версия **0.20.2** для MelonLoader, IL2CPP.
 
-[Скачать G2RSpeedrun.dll](https://github.com/DvHaber/G2R-Speedrun-Mod/raw/refs/heads/main/dist/G2RSpeedrun.dll)
+**[Скачать установщик для Windows x64 (19,6 МБ)](https://github.com/DvHaber/G2R-Speedrun-Mod/raw/refs/heads/main/dist/G2R-Speedrun-Setup.exe)**
 
-## Установка
+В установщик входят G2R Speedrun 0.20.2 и [MelonLoader 0.7.3 x64](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3).
+
+## Быстрая установка
+
+1. Закрой игру и запусти `G2R-Speedrun-Setup.exe`.
+2. Нажми **Обзор** и выбери `Granny 2 Reimagined.exe` в папке игры.
+3. Нажми **Установить**. Если MelonLoader 0.7.3 x64 уже установлен и файлы совпадают, обновится только мод.
+4. Запусти игру и нажми **F2**. Первый запуск может занять несколько минут.
+
+Если установщик обнаружит другую версию загрузчика, он остановится. Для ручной установки с уже настроенным MelonLoader скачай DLL ниже.
+
+## Ручная установка
+
+[Скачать G2RSpeedrun.dll](https://github.com/DvHaber/G2R-Speedrun-Mod/raw/refs/heads/main/dist/G2RSpeedrun.dll)
 
 1. Установи [MelonLoader](https://github.com/LavaGang/MelonLoader/releases) для Granny 2 Reimagined. В разработке использовалась версия 0.7.3.
 2. Запусти игру один раз и закрой её.
